@@ -11,7 +11,7 @@ This repository contains a technical implementation of all four parts of the Ops
 - Calls **OpenAI or Claude** (switchable via `"provider"` key)
 - Returns JSON: `{ "summary": "..." }`
 
-File: `api/main.py`
+Files: `api/main.py`, `llm/providers.py`
 
 ---
 
@@ -70,6 +70,10 @@ venv\Scripts\activate
 
 pip install -r requirements.txt
 
-## 2. Run FastAPI server
+## 2. Add API keys
+
+Copy `.env.example` to `.env` and fill in `OPENAI_API_KEY` and `ANTHROPIC_API_KEY`.
+
+## 3. Run FastAPI server
 
 uvicorn api.main:app --reload
